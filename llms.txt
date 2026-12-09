@@ -1,0 +1,19 @@
+# mjyoke1111 Open-Source Projects
+
+> Root `llms.txt` index for `mjyoke1111.github.io` and `github.com/mjyoke1111` open-source projects.
+
+## Flagship Project — easyPLAY
+
+- [easyPLAY Homepage & 7-Platform Video Demos](https://mjyoke1111.github.io/EasyPlay/): Free MIT open-source multiplatform cinema media player and self-hosted Stremio & Nuvio addon engine for Windows, macOS, Linux, Samsung Tizen 5.0–10.0, LG webOS 4–24, Android/Fire TV, iOS, Web/PWA & Docker, powered by a 32-op Rust N-API accelerator and continuously verified on 7 real OS emulators.
+- [easyPLAY LLMs Index (`EasyPlay/llms.txt`)](https://mjyoke1111.github.io/EasyPlay/llms.txt): Structured index of all downloads, guides, and endpoints.
+- [easyPLAY Complete Technical Reference (`EasyPlay/llms-full.txt`)](https://mjyoke1111.github.io/EasyPlay/llms-full.txt): Full single-file markdown reference for AI search agents.
+- [easyPLAY GitHub Repository](https://github.com/mjyoke1111/EasyPlay): Source code, 4/4 CI, 7/7 real OS emulator suite, and `v3.4.1` releases.
+- [easyPLAY for Samsung TV (`EasyPlay-Tizen`)](https://github.com/mjyoke1111/EasyPlay-Tizen): Clean BYO `.wgt` releases for Apps2Samsung.
+
+## Other Public Projects on `mjyoke1111.github.io`
+
+- [DSH WorkBuddy Pro](https://mjyoke1111.github.io/dsh-workbuddy-pro/) ([GitHub](https://github.com/mjyoke1111/dsh-workbuddy-pro))
+- [dsh-Go](https://mjyoke1111.github.io/dsh-Go/) ([GitHub](https://github.com/mjyoke1111/dsh-Go))
+- [gphotos-ultimate](https://mjyoke1111.github.io/gphotos-ultimate/) ([GitHub](https://github.com/mjyoke1111/gphotos-ultimate))
+- [Project Links Directory](https://mjyoke1111.github.io/links/) ([GitHub](https://github.com/mjyoke1111/links))
+- [Portfolio Hub](https://www.mjyoke1111.biz.id/)
