@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>mjyoke1111 — easyPLAY &amp; Open-Source Projects</title>
-  <meta name="description" content="Official GitHub Pages hub for mjyoke1111 open-source software, featuring easyPLAY — the free MIT cinema media player and self-hosted Stremio/Nuvio addon engine across all 7 platforms.">
+  <title>mjyoke1111 — easyPLAY, DeepSeek Harness &amp; Open-Source Projects</title>
+  <meta name="description" content="Official GitHub Pages hub for mjyoke1111 open-source software: easyPLAY media engine, Rust-accelerated DeepSeek Harness clients and plugins, and hardened Android Morphe patch bundles.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://mjyoke1111.github.io/">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://mjyoke1111.github.io/sitemap.xml">
@@ -12,46 +12,79 @@
   <style>
     :root { color-scheme: dark; }
     body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #07070D; color: #F8FAFC; line-height: 1.6; }
-    main { max-width: 820px; margin: 0 auto; padding: 56px 24px; }
+    main { max-width: 860px; margin: 0 auto; padding: 56px 24px; }
     h1 { font-size: 2rem; margin: 0 0 8px; }
     .sub { color: #BCB8CC; margin: 0 0 32px; }
-    .card { display: block; padding: 20px 22px; margin-bottom: 16px; border-radius: 14px; background: #12101C; border: 1px solid rgba(255,255,255,0.1); text-decoration: none; color: inherit; }
+    .section-title { font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: #94A3B8; margin: 32px 0 14px; }
+    .card { display: block; padding: 20px 22px; margin-bottom: 14px; border-radius: 14px; background: #12101C; border: 1px solid rgba(255,255,255,0.1); text-decoration: none; color: inherit; transition: border-color 140ms ease; }
     .card:hover { border-color: #FF2E5B; }
-    .card h2 { margin: 0 0 6px; font-size: 1.2rem; color: #fff; }
+    .card h2 { margin: 0 0 6px; font-size: 1.15rem; color: #fff; }
     .card p { margin: 0; color: #BCB8CC; font-size: 0.95rem; }
-    .badge { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: rgba(255,46,91,0.18); color: #FF4D73; margin-left: 8px; vertical-align: middle; }
-    ul { display: flex; flex-wrap: wrap; gap: 14px; list-style: none; padding: 0; margin: 28px 0 0; }
+    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: rgba(255,46,91,0.18); color: #FF4D73; margin-left: 8px; vertical-align: middle; }
+    .badge-rust { background: rgba(56,189,248,0.16); color: #38BDF8; }
+    ul { display: flex; flex-wrap: wrap; gap: 14px; list-style: none; padding: 0; margin: 32px 0 0; }
     a { color: #38BDF8; }
   </style>
 </head>
 <body>
   <main>
     <h1>mjyoke1111 Open-Source Hub</h1>
-    <p class="sub">Public software, self-hosted media tooling, and verifiable engineering artifacts.</p>
+    <p class="sub">Public software, self-hosted media tooling, Rust-accelerated harness plugins, and verifiable engineering artifacts.</p>
+
+    <div class="section-title">Flagship Media Engine</div>
 
     <a class="card" href="https://mjyoke1111.github.io/EasyPlay/">
-      <h2>easyPLAY — One Player. Every Screen. <span class="badge">v3.4.1 · MIT</span></h2>
+      <h2>easyPLAY — One Player. Every Screen. <span class="badge">v3.5.0 · MIT</span></h2>
       <p>Free open-source cinema media player &amp; self-hosted Stremio/Nuvio addon engine with a 32-op Rust N-API accelerator, Multi-Debrid Cloud, 100k IPTV, and 7-platform real OS emulator verification (Windows, macOS, Linux, Samsung Tizen, LG webOS, Android/Fire TV, iOS &amp; Web).</p>
     </a>
 
+    <div class="section-title">DeepSeek Harness Clients &amp; Plugins</div>
+
     <a class="card" href="https://mjyoke1111.github.io/dsh-workbuddy-pro/">
-      <h2>DSH WorkBuddy Pro</h2>
-      <p>Multi-account WorkBuddy / CodeBuddy provider plugin for DeepSeek Harness with credit-expiry routing and live telemetry.</p>
+      <h2>DSH WorkBuddy Pro <span class="badge badge-rust">Rust N-API · 5.03× SSE</span></h2>
+      <p>Smart multi-account WorkBuddy / CodeBuddy provider for DeepSeek Harness with credit-expiry routing, lock-hardened cooldown state, <code>rust/wbpro-fast</code> acceleration (5.03× SSE telemetry, 2.75× candidate scoring), and 382/382 dual-mode tests.</p>
     </a>
 
     <a class="card" href="https://mjyoke1111.github.io/dsh-Go/">
-      <h2>dsh-Go</h2>
-      <p>Mobile companion and runtime tools for DeepSeek Harness.</p>
+      <h2>DSH Feather (dsh-Go) <span class="badge badge-rust">v3.1.0 · C11 + Rust C-ABI</span></h2>
+      <p>Ultra-lightweight multi-platform client (12.10 MB APK, 13.78 MB Linux x64, 6 minimal permissions) with &gt;3,100× C11/SIMD SSH crypto and <code>rust/feather-fast</code> (20.24× UTF-8 ring compaction, 13.97× parallel SHA-256, 7.81× ANSI search).</p>
     </a>
 
+    <a class="card" href="https://github.com/mjyoke1111/dsh-agy-link">
+      <h2>DSH AGY Link <span class="badge badge-rust">Rust N-API · 2,391 tests</span></h2>
+      <p>Enhanced Antigravity (<code>agy</code> CLI/ACP) bridge for DeepSeek Harness with 12-language live UI, background-worker protection, and <code>rust/agy-link-fast</code> (2.83× ACP NDJSON framing, 2.54× schedule signal scan, 2.11× FNV-1a alias compaction).</p>
+    </a>
+
+    <a class="card" href="https://github.com/mjyoke1111/dsh-gemini-web">
+      <h2>DSH Gemini Web <span class="badge badge-rust">Go 17.38× · Rust 6.05×</span></h2>
+      <p>One-command Gemini Web cookie-quota provider and <code>gemini-web2api-go</code> bridge with a zero-alloc Go SSE writer (17.38×, 31→0 allocs/op), <code>rust/gemini-web-fast</code> (6.05× SSE, 4.33× token est), and atomic 0600 installer hardening.</p>
+    </a>
+
+    <a class="card" href="https://github.com/mjyoke1111/dsh-go-colab">
+      <h2>DSH Go Colab <span class="badge badge-rust">Rust N-API · 15.33× stats</span></h2>
+      <p>Google Colab compute-unit dashboard plugin for DSH-Go with live balance, burn-rate forecasting, one-tap session stop, and <code>rust/colab-dash-fast</code> (15.33× Neumaier window stats, 2.80× multi-file history scan).</p>
+    </a>
+
+    <div class="section-title">Android Morphe Patch Bundles &amp; Directory</div>
+
     <a class="card" href="https://mjyoke1111.github.io/gphotos-ultimate/">
-      <h2>gphotos-ultimate</h2>
-      <p>Open-source Google Photos tooling and utilities.</p>
+      <h2>G Photos Ultimate <span class="badge badge-rust">174.72× SHA-1 · 531 checks</span></h2>
+      <p>Morphe patch bundle for Google Photos 8.0.0–8.4.0 (GPL-3.0) with Pixel spoofing, EXIF scrubbing, AMOLED theme, 174.72× zero-alloc SHA-1 hex, 3.35× date parsing, bounded LRU caches, and R8 + AnimalSniffer verified builds.</p>
+    </a>
+
+    <a class="card" href="https://github.com/mjyoke1111/x-enhanced">
+      <h2>X Enhanced <span class="badge badge-rust">205 patches · 2.48× MobileConfig</span></h2>
+      <p>Morphe patch bundle for X (Twitter) and Instagram (GPL-3.0) with ad removal, media downloads, translation, bookmark folders, 2.48× cached MobileConfig reflection, 2.47× video parsing, and thread-safe hook flags.</p>
+    </a>
+
+    <a class="card" href="https://github.com/mjyoke1111/mjyoke-morphe-patches">
+      <h2>Morphe Patch Source <span class="badge badge-rust">Rust CLI · 27.09× audit</span></h2>
+      <p>Unified stock-first Morphe patch source for X and Google Photos featuring <code>rust/morphe-audit-fast</code> parallel repository auditing (27.09× across 690 files, 155 patches, 416 fingerprints) and hardened runtime libraries.</p>
     </a>
 
     <a class="card" href="https://mjyoke1111.github.io/links/">
       <h2>Project Links Directory</h2>
-      <p>Full directory of mjyoke1111 live showcases, benchmarks, games, and labs.</p>
+      <p>Full directory of mjyoke1111 live showcases, benchmarks, browser games, research labs, and open-source tools.</p>
     </a>
 
     <ul>
