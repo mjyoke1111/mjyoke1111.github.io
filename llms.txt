@@ -21,7 +21,7 @@
 ## Android Morphe Patch Bundles & Studio Hub
 
 - [G Photos Ultimate](https://mjyoke1111.github.io/gphotos-ultimate/) ([GitHub](https://github.com/mjyoke1111/gphotos-ultimate)): Morphe patch bundle for Google Photos 8.0.0-8.4.0 (GPL-3.0) with 174.72x zero-alloc SHA-1 hex, 3.35x filename date parsing, R8/AnimalSniffer verified `.mpp` builds, and 531/531 offline verification checks.
-- [X Enhanced](https://github.com/mjyoke1111/x-enhanced): 205-patch Morphe bundle for X (Twitter) & Instagram (GPL-3.0) with 2.48x cached MobileConfig reflection, 2.47x video resolution parsing, and thread-safe hook flags.
-- [Morphe Patch Source (`mjyoke-morphe-patches`)](https://github.com/mjyoke1111/mjyoke-morphe-patches): Unified patch source with `rust/morphe-audit-fast` parallel repository auditor (27.09x across 690 files, 155 patches, 416 fingerprints) and 173.32x SHA-1 hex.
+- [X Enhanced](https://mjyoke1111.github.io/x-enhanced/) ([GitHub](https://github.com/mjyoke1111/x-enhanced)): Focused 79-patch stock-first Morphe bundle (`v4.2.0`, GPL-3.0) for X 12.48.1-12.51.0-prod.01 with master Auto-translate everywhere switch, instant scroll-ahead, photo/video/bio/WebView-article translation, Post Filter v3, Mount/Clone, and 813/813 verified tests.
+- [Morphe Patch Source (`mjyoke-morphe-patches`)](https://mjyoke1111.github.io/mjyoke-morphe-patches/) ([GitHub](https://github.com/mjyoke1111/mjyoke-morphe-patches)): Unified 101-patch stock-first source (`v4.3.0`, GPL-3.0) uniting 79 X Enhanced and 22 G Photos Ultimate patches with `rust/morphe-audit-fast` (27.09x), 173.32x SHA-1 hex, 36.9x redaction, and 4-mode APK verification.
 - [Project Links Directory](https://mjyoke1111.github.io/links/) ([GitHub](https://github.com/mjyoke1111/links)): Static links directory for studio showcases, benchmarks, games, labs, and open-source tools.
 - [Portfolio Hub](https://www.mjyoke1111.biz.id/): Live studio portfolio aggregating current metrics across showcases.
